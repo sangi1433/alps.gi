@@ -1,0 +1,459 @@
+:root {
+  --bs-primary: #f28b2a;
+  --bs-primary-rgb: 242, 139, 42;
+}
+.hero-title {
+  font-size: 68px;
+
+  font-weight: 800;
+
+  line-height: 1.2;
+
+  color: #15325b;
+
+  margin-bottom: 25px;
+}
+
+.highlight {
+  color: #f28b2a;
+}
+.fw-bold {
+  color: #15325b;
+}
+.hero-subtitle {
+  font-size: 22px;
+
+  line-height: 1.8;
+
+  color: #64748b;
+
+  max-width: 650px;
+
+  margin-top: 20px;
+}
+.hero {
+  position: relative;
+
+  overflow: hidden;
+}
+
+.hero::before {
+  right: -250px;
+  top: -250px;
+  width: 500px;
+  height: 500px;
+  opacity: 0.15;
+}
+
+.hero::after {
+  .hero::after {
+    left: -250px;
+    bottom: -250px;
+    width: 500px;
+    height: 500px;
+    opacity: 0.15;
+  }
+}
+
+.hero-img {
+  max-width: 500px;
+
+  width: 100%;
+
+  animation: float 4s ease-in-out infinite;
+
+  z-index: 10;
+
+  position: relative;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-18px);
+  }
+
+  100% {
+    transform: translateY(0);
+  }
+}
+
+body {
+  padding-top: 85px;
+  font-family: "Poppins", sans-serif;
+}
+
+.navbar {
+  border-radius: 0;
+}
+
+.navbar-brand {
+  color: #15325b !important;
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.nav-link {
+  color: #374151 !important;
+  font-weight: 600;
+  margin-left: 15px;
+}
+
+.nav-link:hover {
+  color: #f28b2a !important;
+}
+
+.btn-success {
+  border-radius: 30px;
+  padding: 10px 24px;
+}
+#about {
+  padding: 100px 0;
+}
+
+#about img {
+  border-radius: 25px;
+}
+
+#about h2 {
+  font-size: 42px;
+  font-weight: 700;
+}
+
+#about p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+#why-us {
+  padding: 100px 0;
+}
+
+.feature-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 35px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  height: 100%;
+}
+
+.feature-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
+}
+
+.icon {
+  font-size: 55px;
+  margin-bottom: 20px;
+}
+
+.feature-box h4 {
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.feature-box p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+#courses {
+  padding: 100px 0;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(37, 99, 235, 0.2);
+}
+
+.course-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.course-content {
+  padding: 25px;
+}
+
+.course-content h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.course-content p {
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+.course-content span {
+  color: #15325b;
+  font-weight: 700;
+  font-size: 18px;
+}
+#projects {
+  padding: 100px 0;
+}
+
+.project-card {
+  background: #fff;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.project-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.18);
+}
+
+.project-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+}
+
+.project-content {
+  padding: 20px;
+}
+
+.project-content h4 {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.project-content p {
+  color: #6b7280;
+  line-height: 1.7;
+}
+
+#gallery {
+  padding: 100px 0;
+}
+
+.gallery-card {
+  overflow: hidden;
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.gallery-card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+  transition: 0.4s;
+}
+
+.gallery-card:hover img {
+  transform: scale(1.08);
+}
+
+#testimonials {
+  padding: 100px 0;
+}
+
+.testimonial-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 35px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  height: 100%;
+}
+
+.testimonial-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 35px rgba(37, 99, 235, 0.18);
+}
+
+.stars {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.testimonial-card p {
+  color: #6b7280;
+  line-height: 1.8;
+}
+
+.testimonial-card h5 {
+  margin-top: 15px;
+  font-weight: 700;
+}
+/* ================= CONTACT SECTION ================= */
+
+#contact {
+  padding: 80px 0;
+  background: #f8fafc;
+}
+
+#contact .row {
+  align-items: stretch;
+}
+
+.contact-box {
+  background: #fff;
+  border-radius: 20px;
+  padding: 40px;
+  height: 100%;
+
+  display: flex;
+  flex-direction: column;
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.contact-box form {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.contact-box form .row {
+  flex: 1;
+}
+
+.contact-box .btn {
+  margin-top: auto;
+}
+
+.contact-box p {
+  font-size: 18px;
+  margin-bottom: 22px;
+  color: #4b5563;
+}
+
+.contact-box i {
+  color: #15325b;
+  font-size: 22px;
+  margin-right: 10px;
+}
+
+.form-control,
+.form-select {
+  border-radius: 12px;
+  padding: 14px;
+}
+
+textarea {
+  resize: none;
+}
+
+.contact-box button {
+  border-radius: 12px;
+  padding: 14px;
+  font-size: 18px;
+}
+
+/* ================= FOOTER ================= */
+
+.footer {
+  background: #15325b;
+  color: #fff;
+  padding: 40px 0 10px;
+  margin-top: 40px;
+}
+
+.footer h3 {
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.footer h5 {
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+.footer p {
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.footer-links li {
+  margin-bottom: 10px;
+}
+
+.footer hr {
+  margin: 20px 0;
+}
+
+.footer-bottom {
+  padding-top: 5px;
+}
+
+.footer-bottom p {
+  font-size: 18px;
+}
+
+.footer-links {
+  list-style: none !important;
+  padding-left: 0;
+}
+
+.footer .row {
+  row-gap: 20px;
+}
+.copyright {
+  width: 100%;
+  text-align: center;
+  padding: 15px 0;
+  color: #ffffff;
+  background: #15325b;
+  font-size: 16px;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+.navbar-brand img {
+  width: 50px;
+  height: 50px;
+  object-fit: contain;
+}
+
+.navbar-brand span {
+  font-size: 28px;
+  font-weight: 700;
+  color: #f28b2a;
+}
+#ceo {
+  padding: 100px 0;
+  background: #fff;
+}
+
+#ceo img {
+  max-width: 380px;
+  border-radius: 20px;
+}
+
+#ceo h2 {
+  font-weight: 700;
+}
+
+#ceo p {
+  color: #6b7280;
+  line-height: 1.9;
+  font-size: 17px;
+}
+
+@media (max-width: 788px) {
+  .hero h1 {
+    font-size: 50px;
+    line-height: 1.1;
+  }
+
+  .hero p {
+    font-size: 18px;
+  }
+}
